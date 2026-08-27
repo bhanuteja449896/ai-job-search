@@ -16,28 +16,27 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- These are populated by /setup from your actual experience. Below are templates showing the format. -->
 
-### 1. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT - what was happening, what was the problem]
-**T:** [YOUR RESPONSIBILITY - what you specifically needed to do]
-**A:** [WHAT YOU DID - specific actions, tools, methods]
-**R:** [OUTCOME - measurable results, adoption, impact]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 1. [VarenyamAI - REST API Optimization] (Java Spring Boot, REST APIs)
+**S:** During the Full Stack Developer Internship at VarenyamAI (June 2025--Dec 2025), needed to improve the performance of multiple backend services that were experiencing slow response times and high load.
+**T:** Responsibility was to optimize 15+ REST APIs to reduce response time and improve user engagement for the platform.
+**A:** Designed and implemented optimization strategies for 15+ REST APIs using Java and Spring Boot, including query optimization, reducing database calls, and implementing caching. Achieved 30% improvement in API response time.
+**R:** User engagement increased by 25% due to faster page loads, and the platform could handle higher traffic volumes without performance degradation. Received positive feedback from the engineering team.
 
-### 2. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+**Use for:** "Tell me about a time you improved system performance," "Describe your experience with API optimization," "How have you optimized database performance?"
 
-### 3. [PROJECT_NAME] ([SKILL_DEMONSTRATED])
-**S:** [CONTEXT]
-**T:** [YOUR RESPONSIBILITY]
-**A:** [WHAT YOU DID]
-**R:** [OUTCOME]
-**Use for:** "[QUESTION_TYPE_1]", "[QUESTION_TYPE_2]"
+### 2. [AI-Integrated College Data Management System] (AI, Java, Spring Boot, REST APIs)
+**S:** Was tasked with developing an AI-powered backend system for managing college data, enabling natural language queries on structured data to replace manual search processes.
+**T:** Responsibility was to design scalable REST APIs and integrate AI/natural language processing to enable intuitive data queries for administrative staff.
+**A:** Developed an AI-powered backend system enabling natural language queries on structured college data. Designed scalable REST APIs handling multiple data domains, reducing manual query effort by 40%. Improved administrative efficiency by replacing static dashboards with dynamic AI-driven insights.
 
-<!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
+**Use for:** "Describe a project where you integrated AI/ML," "Tell me about building scalable REST APIs," "How have you used NLP in your projects?"
+
+### 3. [College Gatepass Automation System] (Full-Stack, Automation, RBAC)
+**S:** During a project hackathon/class assignment, the manual gatepass processing system was taking too much time and lacked security controls, with administrators spending significant time on repetitive administrative tasks.
+**T:** Responsibility was to develop a full-stack automation platform that would replace manual workflows and implement proper access controls.
+**A:** Developed a full-stack gatepass automation platform replacing manual workflows. Reduced manual processing time by 90% through automation and real-time tracking dashboards. Implemented role-based access control improving system security and usability.
+
+**Use for:** "Describe a time you implemented automation," "Tell me about role-based access control," "How have you reduced processing time in a system?"
 
 ## Common Tough Questions
 

@@ -8,14 +8,14 @@ framework_version: 1.1.1
 <!-- After running /setup, all sections will be filled with your actual information -->
 
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **GitHub:** [YOUR_GITHUB_URL]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Name:** BHANU TEJA MAKKINENI
+- **Location:** Hyderabad, India
+- **Phone:** +91 8328653599
+- **Email:** bhanutejamakkineni@gmail.com
+- **LinkedIn:** https://linkedin.com/in/bhanu-teja-makkineni-a65310265
+- **GitHub:** https://github.com/bhanuteja449896
+- **Status:** Full-time job seeker
+- **Constraints:** Open to relocation within India or fully remote positions
 
 ### Languages
 <!-- Every language you can work in professionally, with your honest level. Used by the
@@ -25,23 +25,20 @@ a hard no, not a gap to smooth over. -->
 
 | Language | Level | Notes |
 |----------|-------|-------|
-| [LANGUAGE] | [LEVEL, e.g. "Native" / "C2" / "B1/B2 (conversational)"] | [optional] |
+| English | Native | Full professional working proficiency |
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| Bachelor of Technology (B.Tech) in Computer Science and Engineering (IoT) | Nov 2022--May 2026 | Malla Reddy College of Engineering and Technology | Computer Science, Internet of Things, full-stack development, data structures |
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
-
-<!-- Add more roles as needed -->
+### Full Stack Developer Intern - VarenyamAI (June 2025--Dec 2025)
+Hyderabad, India
+- Developed and optimized 15+ REST APIs using Java and Spring Boot, improving response time by 30%.
+- Built responsive React.js interfaces, increasing user engagement and reducing page load time by 25%.
 
 ## Independent Projects
 <!-- Projects outside of employment: freelance, open source, personal -->
@@ -50,22 +47,32 @@ a hard no, not a gap to smooth over. -->
 ## Technical Skills
 
 ### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+- **Java** (Proficient): Spring Boot, REST API Design, backend services
+- **Python** (Proficient): Scripting, data processing, automation
+- **JavaScript** (Proficient): React.js, Express.js, frontend development
 
 ### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+- Full-stack web development
+- RESTful API design and implementation
+- Cloud deployment (AWS EC2, S3, RDS)
+- Database design (SQL, PostgreSQL, NoSQL)
 
 ### Software & Tools
-- [TOOL_LIST]
+- Git, GitHub
+- Docker
+- Postman
+- LeetCode (800+ problems solved)
+- VS Code, IntelliJ IDEA
+- Maven, Gradle
 
 ## Publications
 <!-- List peer-reviewed publications, if any -->
 1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
 
 ## Awards
-- [AWARD] - [EVENT] ([YEAR])
+- **Tech community builder** - Built and scaled a tech community in Hyderabad to 500+ members, organizing technical sessions and workshops (2024)
+- **Client delivery** - Successfully delivered 2 full-stack projects to US-based clients, meeting production-level requirements (2025)
+- **Algorithmic skills** - Solved 800+ LeetCode problems demonstrating strong problem-solving and algorithmic skills (2024--present)
 
 ## References
 - [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])

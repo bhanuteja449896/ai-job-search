@@ -1,4 +1,4 @@
-# Job Application Assistant for [YOUR_NAME]
+# Job Application Assistant for BHANU TEJA MAKKINENI
 
 <!-- SETUP: This file is populated by running /setup -->
 <!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
@@ -16,76 +16,81 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 <!-- This section is auto-populated by /setup. You can also fill it in manually. -->
 
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** BHANU TEJA MAKKINENI
+- **Location:** Hyderabad, India (Commute: Open to relocation within India or remote)
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | Native |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Full-time job seeker
+- **LinkedIn headline:** "Full-Stack Developer | Java Spring Boot | React.js | AWS | Open to Opportunities"
 
 ### Education
 <!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **Bachelor of Technology (B.Tech) in Computer Science and Engineering (IoT)** (Nov 2022--May 2026) - Malla Reddy College of Engineering and Technology
+  - Thesis: [N/A - not specified in resume]
+  - Topics: Computer Science, Internet of Things, full-stack development
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+<!-- List your roles, most recent first>
+- **Full Stack Developer Intern** (June 2025--Dec 2025) - VarenyamAI (Hyderabad, India)
+  - Developed and optimized 15+ REST APIs using Java and Spring Boot, improving response time by 30%.
+  - Built responsive React.js interfaces, increasing user engagement and reducing page load time by 25%.
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Java, Python, JavaScript, Spring Boot, React.js
+- **Secondary:** Express.js, SQL, PostgreSQL, NoSQL, AWS (EC2, S3, RDS)
+- **Domain:** Full-stack web development, REST API Design, Cloud-native applications
+- **Software:** Git, GitHub, Docker, Postman, LeetCode
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **CCNA: Introduction to Networks** -- Cisco, 2024
 
 ### Publications
 <!-- List peer-reviewed publications, if any -->
 - [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+- **Tech community builder** - Built and scaled a tech community in Hyderabad to 500+ members, organizing technical sessions and workshops (2024)
+- **Client delivery** - Successfully delivered 2 full-stack projects to US-based clients, meeting production-level requirements (2025)
+- **Algorithmic skills** - Solved 800+ LeetCode problems demonstrating strong problem-solving and algorithmic skills (2024--present)
 
 ### Behavioral Profile
 <!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+- **Analytical thinker** - Breaks down complex problems into solvable components, especially in system design and API architecture
+- **Detail-oriented** - Ensures clean code, proper documentation, and verified results (800+ LeetCode problems, rigorous testing)
+- **Collaborative builder** - Works effectively in teams to deliver full-stack solutions, from database design to frontend interfaces
+- **Strengths:** Strong problem-solving skills, full-stack expertise, performance optimization, continuous learning
+- **Growth areas:** People management, strategic product planning, cross-team collaboration
+- **Thrives in:** Fast-paced environments with clear technical challenges, opportunities to work with modern stacks (Java, React, AWS), roles that involve system design
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+<!-- What motivates you professionally>
+- Building scalable and secure web applications with modern tech stacks
+- Solving complex technical challenges through system design and optimization
+- Working on AI-integrated systems that improve administrative efficiency
+- Mentoring junior developers and contributing to technical communities
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+<!-- Industries and companies you're targeting>
+- **Software product companies** - SAS, PaaS, SaaS platforms built on Java/spring/React
+- **Fintech** - Digital payment systems, wallet solutions, transaction processing
+- **EdTech** - Educational data management, college administration systems
+- **SaaS B2B** - Business tools, workflow automation, API-driven platforms
 
 ### Deal-breakers
 <!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+automatically from your Languages table above - don't duplicate them here.>
+- **Relocation required outside India** - Prefer roles within India or fully remote
+- **Security clearance requirements** - Unless explicitly sponsored, roles requiring clearance are a mismatch
+- **More than 3 years remote work experience required** for fully on-site roles (preference for hybrid/flexible)
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

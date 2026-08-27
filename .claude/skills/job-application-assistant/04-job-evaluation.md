@@ -60,9 +60,11 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Java, Spring Boot, REST API Design, React.js, full-stack web development, AWS (EC2, S3, RDS), Git, Docker, LeetCode problem-solving
+
+**Moderate match areas:** Python, JavaScript, Express.js, SQL, PostgreSQL, NoSQL, CI/CD basics, testing frameworks, Agile methodologies
+
+**Weak match areas:** Angular/Vue.js frontend frameworks, mobile development (iOS/Android), Kubernetes orchestration, microservices architecture beyond basic Docker, GraphQL, machine learning model deployment
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -74,9 +76,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** Full-stack development with Java Spring Boot and React.js, 15+ REST APIs developed, internship experience at VarenyamAI (June 2025--Dec 2025), academic projects with CGPA 9.04
+**Moderate:** B.Tech academic projects (AI-Integrated College Data Management System, Digital Wallet Payment System, College Gatepass Automation System), strong algorithmic foundation (800+ LeetCode problems)
+**Entry-level:** Roles fresh out of B.Tech with limited professional experience, but with strong academic projects and demonstrated skills
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?
@@ -107,19 +109,20 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Build scalable, secure web applications using modern tech stacks (Java, Spring Boot, React.js, AWS)
+- Work on AI-integrated systems that improve administrative efficiency and decision-making
+- Progress to senior full-stack developer → staff engineer → architectural leadership roles
+- Contribute to technical communities and mentor junior developers
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
-- Non-task factors: leadership style, department culture, company values, degree of autonomy
+- Tasks that energize: Designing system architecture, optimizing API performance, integrating AI features, solving complex technical problems, mentoring junior developers
+- Tasks that drain: Maintenance-only work without growth opportunities, repetitive bug fixes without root cause analysis, working with obsolete technology stacks
+- Non-task factors: Leadership style that supports innovation, company values aligned with continuous learning, degree of autonomy in decision-making, opportunities to work on greenfield projects
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Open to relocation within India or fully remote positions
+- **Flexibility**: Prefer hybrid or flexible work arrangements, open to on-site when working on collaborative projects
+- **Professional development**: Continuous learning through tech communities, LeetCode, contributing to open source, pursuing certifications (e.g., advanced AWS, Kubernetes)
 
 ### 6. Salary Benchmark (Optional)
 

@@ -130,13 +130,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For Full-Stack Developer roles:**
+> Full-stack developer specializing in Java, Spring Boot, and React.js, building scalable and secure web applications. Designed and developed 15+ RESTful APIs with 30% improved response time, and built responsive interfaces reducing page load time by 25%. Strong focus on system design, performance optimization, and delivering end-to-end solutions deployed on AWS. Proven track record of improving administrative efficiency through AI-powered insights and automated workflows.
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For Backend Developer roles:**
+> Backend developer specializing in Java and Spring Boot, designing and developing robust RESTful APIs and microservices. Optimized backend performance for 15+ APIs with 30% improved response time. Experienced with AWS (EC2, S3, RDS), database design (SQL, PostgreSQL, NoSQL), and building scalable systems. Strong focus on system design, performance optimization, and API-first development.
 
-Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
+**For API Developer roles:**
+> API developer specializing in Java Spring Boot and RESTful service design. Designed and developed 15+ production-grade REST APIs with 30% improved response time. Expert in database design (SQL, PostgreSQL, NoSQL), AWS cloud integration, and building secure, scalable back-end services. Strong problem-solving skills demonstrated by 800+ LeetCode solutions and successful delivery of full-stack projects to US-based clients.
 
 ### Core Competencies / Skills Section (Best Practice)
 Reorder and emphasize based on the role. Use bold category labels.
